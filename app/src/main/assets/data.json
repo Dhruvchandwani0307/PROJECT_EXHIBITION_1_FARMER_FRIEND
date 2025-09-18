@@ -1,0 +1,174 @@
+{
+  "plant_disease": [
+    {
+      "name": "Apple Scab",
+      "symptoms": "Dark, scabby lesions on leaves and fruit. Leaves may yellow and drop prematurely. Fruit develops rough, corky spots.",
+      "management": "Apply fungicides in early spring. Remove fallen leaves and fruit. Prune for better air circulation. Use resistant varieties."
+    },
+    {
+      "name": "Apple Black Rot",
+      "symptoms": "Circular, dark brown spots on leaves. Fruit develops black, sunken lesions. Cankers form on branches.",
+      "management": "Remove infected plant material. Apply copper fungicides. Improve air circulation through pruning. Avoid overhead watering."
+    },
+    {
+      "name": "Apple Cedar Rust",
+      "symptoms": "Yellow-orange spots on leaves. Galls on cedar trees. Fruit may develop rust-colored spots.",
+      "management": "Remove nearby cedar trees if possible. Apply fungicides during spring. Plant resistant apple varieties."
+    },
+    {
+      "name": "Apple Healthy",
+      "symptoms": "No visible disease symptoms. Leaves are green and healthy. Fruit appears normal.",
+      "management": "Continue current care practices. Maintain proper watering and fertilization. Monitor for any signs of disease."
+    },
+    {
+      "name": "Cherry Healthy",
+      "symptoms": "No visible disease symptoms. Leaves are green and healthy. Fruit appears normal.",
+      "management": "Continue current care practices. Maintain proper watering and fertilization. Monitor for any signs of disease."
+    },
+    {
+      "name": "Cherry Powdery Mildew",
+      "symptoms": "White, powdery coating on leaves and shoots. Leaves may curl and distort. Reduced fruit quality.",
+      "management": "Apply sulfur-based fungicides. Improve air circulation. Remove infected plant parts. Avoid overhead watering."
+    },
+    {
+      "name": "Corn Common Rust",
+      "symptoms": "Small, reddish-brown pustules on leaves. Pustules may turn black as they mature. Reduced yield.",
+      "management": "Plant resistant varieties. Apply fungicides if needed. Remove crop debris after harvest. Rotate crops."
+    },
+    {
+      "name": "Corn Gray Leaf Spot",
+      "symptoms": "Rectangular, gray-brown lesions on leaves. Lesions may coalesce and cause leaf death.",
+      "management": "Plant resistant varieties. Apply fungicides during tasseling. Remove crop debris. Practice crop rotation."
+    },
+    {
+      "name": "Corn Healthy",
+      "symptoms": "No visible disease symptoms. Leaves are green and healthy. Plants appear vigorous.",
+      "management": "Continue current care practices. Maintain proper fertilization and irrigation. Monitor for any signs of disease."
+    },
+    {
+      "name": "Corn Northern Leaf Blight",
+      "symptoms": "Large, tan to brown lesions on leaves. Lesions are cigar-shaped and may have dark borders.",
+      "management": "Plant resistant varieties. Apply fungicides if needed. Remove crop debris. Practice crop rotation."
+    },
+    {
+      "name": "Grape Black Rot",
+      "symptoms": "Circular, dark spots on leaves and fruit. Fruit shrivels and turns black. Leaves may drop.",
+      "management": "Apply fungicides during bloom. Remove infected plant material. Improve air circulation. Use resistant varieties."
+    },
+    {
+      "name": "Grape Esca",
+      "symptoms": "Yellowing and browning of leaves. Wood decay in older vines. Reduced fruit quality.",
+      "management": "Prune infected wood. Apply fungicides to wounds. Improve drainage. Use healthy planting material."
+    },
+    {
+      "name": "Grape Healthy",
+      "symptoms": "No visible disease symptoms. Leaves are green and healthy. Vines appear vigorous.",
+      "management": "Continue current care practices. Maintain proper pruning and training. Monitor for any signs of disease."
+    },
+    {
+      "name": "Grape Leaf Blight",
+      "symptoms": "Brown spots on leaves that may coalesce. Leaves may yellow and drop. Reduced photosynthesis.",
+      "management": "Apply copper fungicides. Remove infected leaves. Improve air circulation. Avoid overhead watering."
+    },
+    {
+      "name": "Orange Haunglongbing",
+      "symptoms": "Yellowing of leaves with green veins. Small, misshapen fruit. Stunted growth.",
+      "management": "Remove infected trees immediately. Control psyllid vectors. Use disease-free planting material. Apply systemic insecticides."
+    },
+    {
+      "name": "Peach Bacterial Spot",
+      "symptoms": "Small, dark spots on leaves and fruit. Spots may have yellow halos. Fruit may crack.",
+      "management": "Apply copper fungicides. Remove infected plant material. Improve air circulation. Use resistant varieties."
+    },
+    {
+      "name": "Peach Healthy",
+      "symptoms": "No visible disease symptoms. Leaves are green and healthy. Fruit appears normal.",
+      "management": "Continue current care practices. Maintain proper watering and fertilization. Monitor for any signs of disease."
+    },
+    {
+      "name": "Pepper Bacterial Spot",
+      "symptoms": "Small, dark spots on leaves and fruit. Spots may have yellow halos. Leaves may drop.",
+      "management": "Apply copper fungicides. Remove infected plant material. Avoid overhead watering. Use disease-free seeds."
+    },
+    {
+      "name": "Pepper Healthy",
+      "symptoms": "No visible disease symptoms. Leaves are green and healthy. Fruit appears normal.",
+      "management": "Continue current care practices. Maintain proper watering and fertilization. Monitor for any signs of disease."
+    },
+    {
+      "name": "Potato Early Blight",
+      "symptoms": "Dark brown spots on leaves with concentric rings. Spots may coalesce. Reduced yield.",
+      "management": "Apply fungicides. Remove infected plant material. Improve air circulation. Practice crop rotation."
+    },
+    {
+      "name": "Potato Healthy",
+      "symptoms": "No visible disease symptoms. Leaves are green and healthy. Plants appear vigorous.",
+      "management": "Continue current care practices. Maintain proper fertilization and irrigation. Monitor for any signs of disease."
+    },
+    {
+      "name": "Potato Late Blight",
+      "symptoms": "Dark, water-soaked lesions on leaves. White mold on underside of leaves. Rapid plant death.",
+      "management": "Apply fungicides immediately. Remove infected plants. Improve air circulation. Use resistant varieties."
+    },
+    {
+      "name": "Strawberry Healthy",
+      "symptoms": "No visible disease symptoms. Leaves are green and healthy. Fruit appears normal.",
+      "management": "Continue current care practices. Maintain proper watering and fertilization. Monitor for any signs of disease."
+    },
+    {
+      "name": "Strawberry Leaf Scorch",
+      "symptoms": "Reddish-brown spots on leaves. Spots may coalesce and cause leaf death. Reduced fruit quality.",
+      "management": "Apply fungicides. Remove infected leaves. Improve air circulation. Use resistant varieties."
+    },
+    {
+      "name": "Tomato Bacterial Spot",
+      "symptoms": "Small, dark spots on leaves and fruit. Spots may have yellow halos. Fruit may crack.",
+      "management": "Apply copper fungicides. Remove infected plant material. Avoid overhead watering. Use disease-free seeds."
+    },
+    {
+      "name": "Tomato Early Blight",
+      "symptoms": "Dark brown spots on leaves with concentric rings. Spots may coalesce. Reduced yield.",
+      "management": "Apply fungicides. Remove infected plant material. Improve air circulation. Practice crop rotation."
+    },
+    {
+      "name": "Tomato Healthy",
+      "symptoms": "No visible disease symptoms. Leaves are green and healthy. Fruit appears normal.",
+      "management": "Continue current care practices. Maintain proper watering and fertilization. Monitor for any signs of disease."
+    },
+    {
+      "name": "Tomato Late Blight",
+      "symptoms": "Dark, water-soaked lesions on leaves. White mold on underside of leaves. Rapid plant death.",
+      "management": "Apply fungicides immediately. Remove infected plants. Improve air circulation. Use resistant varieties."
+    },
+    {
+      "name": "Tomato Leaf Mold",
+      "symptoms": "Yellow spots on upper leaf surface. Gray mold on lower leaf surface. Reduced photosynthesis.",
+      "management": "Apply fungicides. Remove infected leaves. Improve air circulation. Avoid overhead watering."
+    },
+    {
+      "name": "Tomato Septoria Leaf Spot",
+      "symptoms": "Small, dark spots on leaves with gray centers. Spots may coalesce. Leaves may drop.",
+      "management": "Apply fungicides. Remove infected leaves. Improve air circulation. Practice crop rotation."
+    },
+    {
+      "name": "Tomato Spider Mites",
+      "symptoms": "Fine webbing on leaves. Yellow stippling on leaves. Leaves may drop. Reduced plant vigor.",
+      "management": "Apply miticides. Increase humidity. Remove heavily infested leaves. Use beneficial insects."
+    },
+    {
+      "name": "Tomato Target Spot",
+      "symptoms": "Circular, dark spots on leaves with concentric rings. Spots may coalesce. Reduced yield.",
+      "management": "Apply fungicides. Remove infected plant material. Improve air circulation. Practice crop rotation."
+    },
+    {
+      "name": "Tomato Mosaic Virus",
+      "symptoms": "Mottled yellow and green patterns on leaves. Stunted growth. Distorted fruit.",
+      "management": "Remove infected plants immediately. Control aphid vectors. Use disease-free seeds. Practice good sanitation."
+    },
+    {
+      "name": "Tomato Yellow Leaf Curl Virus",
+      "symptoms": "Yellowing and curling of leaves. Stunted growth. Reduced fruit set.",
+      "management": "Remove infected plants immediately. Control whitefly vectors. Use resistant varieties. Apply systemic insecticides."
+    }
+  ]
+}
