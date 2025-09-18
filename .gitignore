@@ -1,0 +1,35 @@
+# Android/Gradle
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+outputs/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local configuration
+local.properties
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+
+# APK/AAB artifacts
+*.apk
+*.ap_
+*.aab
+
+# Logs
+*.log
+
+# TensorFlow model artifacts (if any outside assets)
+**/checkpoints/
+**/saved_models/
+
+# Keep Gradle wrapper files (do NOT ignore)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
